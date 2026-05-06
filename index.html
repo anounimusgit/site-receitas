@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panela de Guerra | Receitas simples pra quem não tem tempo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#top" aria-label="Início">
+        <span class="logo-mark">🍳</span>
+        <span>Panela de Guerra</span>
+      </a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="#receitas">Receitas</a>
+        <a href="#cardapio">Cardápio semanal</a>
+        <a href="#passo-a-passo">Passo a passo</a>
+        <a href="#editar">Editar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="container hero">
+      <div>
+        <span class="badge">🔥 comida realista, barata e sem frescura</span>
+        <h1>Receitas pra quem tem fome, pouco dinheiro e zero tempo.</h1>
+        <p>
+          Um blog didático para estudantes, iniciantes e sobreviventes da rotina. Aqui a ideia é pegar o básico — pão, ovo, arroz, macarrão, banana, batata, feijão — e transformar em comida simples, gostosa e possível.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cardapio">Ver cardápio da semana</a>
+          <a class="btn btn-secondary" href="#receitas">Explorar receitas</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <!-- Mesma foto do Pão com Ovo Turbo -->
+        <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=1200&q=75" alt="Ovo frito em torrada feito em casa" />
+        <div class="hero-note">
+          <strong>Regra da casa:</strong>
+          <p>Se sujar mais que uma panela, tem que valer muito a pena.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="receitas" class="container">
+      <div class="section-head">
+        <div>
+          <span class="badge">Receitas rápidas</span>
+          <h2>Comece por aqui</h2>
+        </div>
+        <p>Cards simples para navegar. Ao clicar, a pessoa cai direto no passo a passo completo da receita.</p>
+      </div>
+
+      <div class="grid">
+        <!-- Pão com ovo: fried egg on toast, no meat -->
+        <a class="recipe-card" href="#receita-pao-ovo-turbo">
+          <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=900&q=75" alt="Pão torrado com ovo frito" />
+          <div class="recipe-content">
+            <div class="tags"><span class="tag">1 frigideira</span><span class="tag">10 min</span></div>
+            <h3>Pão com Ovo Turbo</h3>
+            <p>O clássico de sobrevivência com cara de lanche decente.</p>
+            <div class="meta"><span>💸 barato</span><span>🥚 proteína</span></div>
+          </div>
+        </a>
+
+        <!-- Macarrão alho e óleo: plain pasta with garlic oil, vegetarian -->
+        <a class="recipe-card" href="#receita-macarrao-alho-oleo-ovo">
+          <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&w=900&q=75" alt="Macarrão simples com alho e azeite" />
+          <div class="recipe-content">
+            <div class="tags"><span class="tag">1 panela</span><span class="tag">15 min</span></div>
+            <h3>Macarrão Alho, Óleo e Ovo</h3>
+            <p>Macarrão de preguiçoso, mas com sustância.</p>
+            <div class="meta"><span>🍝 rápido</span><span>🥚 reforçado</span></div>
+          </div>
+        </a>
+
+        <!-- Arroz e feijão: prato simples com arroz e feijão preto -->
+        <a class="recipe-card" href="#receita-arroz-feijao-mexido">
+          <img src="https://images.unsplash.com/photo-1543353071-c953d88f7033?q=80&w=1925&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Arroz e feijão no prato" />
+          <div class="recipe-content">
+            <div class="tags"><span class="tag">usa sobra</span><span class="tag">12 min</span></div>
+            <h3>Arroz e Feijão Mexidão</h3>
+            <p>A sobra de ontem virando almoço de hoje sem tristeza.</p>
+            <div class="meta"><span>🍚 usa sobra</span><span>🫘 sustenta</span></div>
+          </div>
+        </a>
+
+        <!-- Batata microondas: thin potato slices crispy on plate -->
+        <a class="recipe-card" href="#receita-batata-microondas">
+          <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=900&q=75" alt="Fatias de batata crocantes no microondas" />
+          <div class="recipe-content">
+            <div class="tags"><span class="tag">micro-ondas</span><span class="tag">9 min</span></div>
+            <h3>Batata Crocante de Micro-ondas</h3>
+            <p>Fatias fininhas de batata, tipo chips pobre, feitas no micro-ondas.</p>
+            <div class="meta"><span>🥔 barato</span><span>☕ sem panela</span></div>
+          </div>
+        </a>
+
+        <!-- Banana amassada: tigela de aveia com banana fatiada, close bonito -->
+        <a class="recipe-card" href="#receita-banana-aveia">
+          <img src="https://images.unsplash.com/photo-1657373373438-db858cf59399?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Banana amassada com aveia" />
+          <div class="recipe-content">
+            <div class="tags"><span class="tag">café</span><span class="tag">3 min</span></div>
+            <h3>Banana Amassada Salvadora</h3>
+            <p>Café da manhã barato que segura a fome por mais tempo.</p>
+            <div class="meta"><span>🍌 barato</span><span>⏱️ sem fogo</span></div>
+          </div>
+        </a>
+
+        <!-- Tapioca: tapioca brasileira dobrada no prato -->
+        <a class="recipe-card" href="#receita-tapioca-preguicosa">
+          <img src="https://images.unsplash.com/photo-1676515231566-eb804ac487c1?q=80&w=1943&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tapioca dobrada na frigideira" />
+          <div class="recipe-content">
+            <div class="tags"><span class="tag">frigideira</span><span class="tag">8 min</span></div>
+            <h3>Tapioca Preguiçosa</h3>
+            <p>Uma base simples que vira doce, salgada ou almoço improvisado.</p>
+            <div class="meta"><span>🧀 versátil</span><span>👌 fácil</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="cardapio" class="container">
+      <div class="section-head">
+        <div>
+          <span class="badge">Semana 1</span>
+          <h2>Cardápio semanal</h2>
+        </div>
+        <p>Ideias simples para uma semana. Cada item leva direto para a receita sugerida.</p>
+      </div>
+
+      <div class="weekly-menu">
+        <div class="week-grid">
+          <div class="day"><strong>Segunda</strong><a href="#receita-banana-aveia">Café: Banana Amassada</a><a href="#receita-arroz-feijao-mexido">Jantar: Arroz e Feijão Mexidão</a></div>
+          <div class="day"><strong>Terça</strong><a href="#receita-pao-ovo-turbo">Café/Janta: Pão com Ovo Turbo</a><a href="#receita-macarrao-alho-oleo-ovo">Almoço: Macarrão Alho, Óleo e Ovo</a></div>
+          <div class="day"><strong>Quarta</strong><a href="#receita-batata-microondas">Janta: Batata Crocante</a><a href="#receita-tapioca-preguicosa">Lanche: Tapioca Preguiçosa</a></div>
+          <div class="day"><strong>Quinta</strong><a href="#receita-macarrao-alho-oleo-ovo">Almoço: Macarrão Reforçado</a><a href="#receita-banana-aveia">Café: Banana Amassada</a></div>
+          <div class="day"><strong>Sexta</strong><a href="#receita-pao-ovo-turbo">Janta: Pão com Ovo Turbo</a><a href="#receita-arroz-feijao-mexido">Marmita: Mexidão de Sobras</a></div>
+          <div class="day"><strong>Sábado</strong><a href="#receita-tapioca-preguicosa">Brunch: Tapioca Preguiçosa</a><a href="#receita-batata-microondas">Noite: Batata Crocante</a></div>
+          <div class="day"><strong>Domingo</strong><a href="#receita-arroz-feijao-mexido">Almoço: Arroz e Feijão Mexidão</a><a href="#receita-pao-ovo-turbo">Noite: Pão com Ovo Turbo</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="passo-a-passo" class="container">
+      <div class="section-head">
+        <div>
+          <span class="badge">Modo tutorial</span>
+          <h2>Receitas completas</h2>
+        </div>
+        <p>Estrutura pronta para você editar toda semana: imagem, ingredientes, passos e dica final.</p>
+      </div>
+
+      <!-- Pão com ovo: torrada com ovo, sem carne -->
+      <article class="recipe-detail" id="receita-pao-ovo-turbo">
+        <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=1100&q=75" alt="Pão torrado com ovo frito" />
+        <div class="recipe-body">
+          <div class="tags"><span class="tag">10 min</span><span class="tag">1 pessoa</span><span class="tag">iniciante absoluto</span></div>
+          <h3>Pão com Ovo Turbo</h3>
+          <p>Para quando você só tem pão e ovo, mas quer fingir que planejou um lanche bonito.</p>
+          <div class="split">
+            <div class="box">
+              <h4>Ingredientes</h4>
+              <ul>
+                <li>1 pão francês ou 2 fatias de pão</li>
+                <li>1 ou 2 ovos</li>
+                <li>Sal</li>
+                <li>Óleo, manteiga ou margarina</li>
+                <li>Opcional: queijo, tomate, orégano ou molho de pimenta</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h4>Passo a passo</h4>
+              <ol>
+                <li>Aqueça a frigideira com um fio de óleo.</li>
+                <li>Quebre o ovo e jogue uma pitada de sal.</li>
+                <li>Mexa ou deixe inteiro, do jeito que conseguir.</li>
+                <li>Coloque queijo ou tomate se tiver.</li>
+                <li>Abra o pão, coloque o ovo e finalize com orégano ou pimenta.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="tip">Dica de pobre gourmet: toste o pão na frigideira antes. Parece outro lanche.</div>
+        </div>
+      </article>
+
+      <!-- Macarrão: alho e azeite com ovo, sem carne -->
+      <article class="recipe-detail" id="receita-macarrao-alho-oleo-ovo">
+        <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&w=1100&q=75" alt="Macarrão com alho e azeite" />
+        <div class="recipe-body">
+          <div class="tags"><span class="tag">15 min</span><span class="tag">1 panela</span><span class="tag">barato</span></div>
+          <h3>Macarrão Alho, Óleo e Ovo</h3>
+          <p>Uma receita melhor que miojo, quase tão rápida, e com ingredientes de sobrevivência.</p>
+          <div class="split">
+            <div class="box">
+              <h4>Ingredientes</h4>
+              <ul>
+                <li>1 porção de macarrão</li>
+                <li>1 ovo</li>
+                <li>1 dente de alho ou alho em pó</li>
+                <li>Óleo ou manteiga</li>
+                <li>Sal</li>
+                <li>Opcional: queijo ralado, cheiro-verde ou pimenta</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h4>Passo a passo</h4>
+              <ol>
+                <li>Cozinhe o macarrão em água com sal.</li>
+                <li>Escorra, mas guarde um pouquinho da água.</li>
+                <li>Na mesma panela, coloque óleo e doure o alho.</li>
+                <li>Jogue o macarrão de volta e misture.</li>
+                <li>Quebre o ovo e mexa até cozinhar.</li>
+                <li>Finalize com pimenta ou queijo, se tiver.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="tip">Dica: a água do cozimento ajuda a deixar o macarrão menos seco.</div>
+        </div>
+      </article>
+
+      <!-- Arroz e feijão: bowl simples, sem carne -->
+      <article class="recipe-detail" id="receita-arroz-feijao-mexido">
+        <img src="https://images.unsplash.com/photo-1543353071-c953d88f7033?q=80&w=1925&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Arroz e feijão no prato" />
+        <div class="recipe-body">
+          <div class="tags"><span class="tag">12 min</span><span class="tag">usa sobra</span><span class="tag">marmita</span></div>
+          <h3>Arroz e Feijão Mexidão</h3>
+          <p>O almoço mais brasileiro possível: pega sobra, esquenta direito e transforma em prato único.</p>
+          <div class="split">
+            <div class="box">
+              <h4>Ingredientes</h4>
+              <ul>
+                <li>1 prato de arroz pronto</li>
+                <li>1 concha de feijão pronto</li>
+                <li>1 ovo</li>
+                <li>Alho, cebola ou tempero pronto</li>
+                <li>Opcional: tomate, couve, cenoura ralada ou farofa</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h4>Passo a passo</h4>
+              <ol>
+                <li>Aqueça uma panela ou frigideira.</li>
+                <li>Refogue alho/cebola se tiver.</li>
+                <li>Coloque o arroz e o feijão.</li>
+                <li>Misture até ficar bem quente.</li>
+                <li>Abra um espaço, coloque o ovo e mexa tudo junto.</li>
+                <li>Finalize com farofa ou pimenta se tiver.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="tip">Dica: se ficar seco, coloca uma colher de água e mexe de novo.</div>
+        </div>
+      </article>
+
+      <!-- Batata microondas: fatias finas de batata crocante no prato -->
+      <article class="recipe-detail" id="receita-batata-microondas">
+        <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1100&q=75" alt="Chips de batata finos e crocantes feitos no micro-ondas" />
+        <div class="recipe-body">
+          <div class="tags"><span class="tag">9 min</span><span class="tag">micro-ondas</span><span class="tag">sem técnica</span></div>
+          <h3>Batata Crocante de Micro-ondas</h3>
+          <p>Batata em fatias finas, crocante nas bordas, feita sem fritura e sem panela.</p>
+          <div class="split">
+            <div class="box">
+              <h4>Ingredientes</h4>
+              <ul>
+                <li>1 batata média</li>
+                <li>1 fio de óleo ou azeite</li>
+                <li>Sal</li>
+                <li>Opcional: páprica, pimenta, orégano ou queijo ralado</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h4>Passo a passo</h4>
+              <ol>
+                <li>Lave a batata e corte em fatias bem fininhas.</li>
+                <li>Seque as fatias com papel toalha ou pano limpo.</li>
+                <li>Misture com um fio de óleo e sal.</li>
+                <li>Espalhe em um prato, sem empilhar.</li>
+                <li>Leve ao micro-ondas por 3 minutos.</li>
+                <li>Vire as fatias e coloque mais 2 a 3 minutos, olhando para não queimar.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="tip">Dica: quanto mais fina a fatia e mais seca a batata, mais crocante ela fica.</div>
+        </div>
+      </article>
+
+      <!-- Banana amassada: banana com aveia, sem fogo -->
+      <article class="recipe-detail" id="receita-banana-aveia">
+        <img src="https://images.unsplash.com/photo-1657373373438-db858cf59399?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Banana amassada com aveia no prato" />
+        <div class="recipe-body">
+          <div class="tags"><span class="tag">3 min</span><span class="tag">sem fogo</span><span class="tag">café da manhã</span></div>
+          <h3>Banana Amassada Salvadora</h3>
+          <p>Barata, rápida e melhor que sair de casa só no ódio.</p>
+          <div class="split">
+            <div class="box">
+              <h4>Ingredientes</h4>
+              <ul>
+                <li>1 banana</li>
+                <li>2 colheres de aveia</li>
+                <li>Canela, se tiver</li>
+                <li>Opcional: leite, iogurte, pasta de amendoim ou mel</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h4>Passo a passo</h4>
+              <ol>
+                <li>Amasse a banana com um garfo.</li>
+                <li>Misture a aveia.</li>
+                <li>Coloque canela se tiver.</li>
+                <li>Se quiser mais cremoso, adicione um pouco de leite.</li>
+                <li>Coma direto do prato ou pote.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="tip">Dica: com pasta de amendoim vira café da manhã de respeito.</div>
+        </div>
+      </article>
+
+      <!-- Tapioca: tapioca dobrada na frigideira, sem carne -->
+      <article class="recipe-detail" id="receita-tapioca-preguicosa">
+        <img src="https://images.unsplash.com/photo-1676515231566-eb804ac487c1?q=80&w=1943&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tapioca dobrada com queijo na frigideira" />
+        <div class="recipe-body">
+          <div class="tags"><span class="tag">8 min</span><span class="tag">frigideira</span><span class="tag">doce ou salgada</span></div>
+          <h3>Tapioca Preguiçosa</h3>
+          <p>Uma base neutra que aceita queijo, ovo, banana, tomate ou o que tiver na geladeira.</p>
+          <div class="split">
+            <div class="box">
+              <h4>Ingredientes</h4>
+              <ul>
+                <li>3 colheres de goma de tapioca</li>
+                <li>Uma pitada de sal</li>
+                <li>Recheio: queijo, ovo mexido, banana, tomate, milho ou requeijão</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h4>Passo a passo</h4>
+              <ol>
+                <li>Aqueça a frigideira sem óleo.</li>
+                <li>Espalhe a goma como se fosse uma panqueca fina.</li>
+                <li>Espere grudar e firmar.</li>
+                <li>Coloque o recheio.</li>
+                <li>Dobre no meio e aqueça mais um pouco.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="tip">Dica: banana com canela fica barato e parece sobremesa.</div>
+        </div>
+      </article>
+    </section>
+
+    <section id="editar" class="container">
+      <div class="edit-note">
+        <div>
+          <h2>Como atualizar semanalmente</h2>
+          <p>Copie um bloco <code>&lt;article class="recipe-detail"&gt;</code>, troque o ID, imagem, ingredientes e passos. Depois adicione o link novo nos cards e no cardápio semanal.</p>
+        </div>
+        <a class="btn btn-primary" href="#receitas">Voltar às receitas</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Panela de Guerra — receitas simples, baratas e possíveis. Atualização semanal manual.</p>
+    </div>
+  </footer>
+</body>
+</html>
